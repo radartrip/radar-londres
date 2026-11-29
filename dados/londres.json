@@ -7070,6 +7070,15 @@
     "cia": "FR",
     "escalas": 1,
     "gaveta": "datas"
+   },
+   {
+    "t": "2026-11-29T05:27:17.743473+00:00",
+    "preco": 540,
+    "ida": "2027-03-05",
+    "volta": "2027-03-14",
+    "cia": "FR",
+    "escalas": 1,
+    "gaveta": "datas"
    }
   ],
   "RIO": [
@@ -11221,6 +11230,15 @@
     "cia": "FR",
     "escalas": 3,
     "gaveta": "datas"
+   },
+   {
+    "t": "2026-11-29T05:27:17.743473+00:00",
+    "preco": 535,
+    "ida": "2027-03-01",
+    "volta": "2027-03-10",
+    "cia": "FR",
+    "escalas": 3,
+    "gaveta": "datas"
    }
   ],
   "GYN": [
@@ -14229,6 +14247,15 @@
     "cia": "FR",
     "escalas": 2,
     "gaveta": "datas"
+   },
+   {
+    "t": "2026-11-29T05:27:17.743473+00:00",
+    "preco": 939,
+    "ida": "2027-01-22",
+    "volta": "2027-01-23",
+    "cia": "FR",
+    "escalas": 2,
+    "gaveta": "datas"
    }
   ],
   "VIX": [
@@ -16999,6 +17026,15 @@
    },
    {
     "t": "2026-11-29T04:21:35.721466+00:00",
+    "preco": 1353,
+    "ida": "2026-12-25",
+    "volta": "2027-01-05",
+    "cia": "W9",
+    "escalas": 2,
+    "gaveta": "datas"
+   },
+   {
+    "t": "2026-11-29T05:27:17.743473+00:00",
     "preco": 1353,
     "ida": "2026-12-25",
     "volta": "2027-01-05",
@@ -20856,6 +20892,15 @@
     "cia": "U2",
     "escalas": 3,
     "gaveta": "datas"
+   },
+   {
+    "t": "2026-11-29T05:27:17.743473+00:00",
+    "preco": 1167,
+    "ida": "2026-12-14",
+    "volta": "2026-12-17",
+    "cia": "U2",
+    "escalas": 3,
+    "gaveta": "datas"
    }
   ]
  },
@@ -20873,7 +20918,7 @@
  "offset": 834995782,
  "sf_vistos": [],
  "ultimo_quadro": "2026-11-28",
- "ultima_leitura": "2026-11-29T04:21:35.721466+00:00",
+ "ultima_leitura": "2026-11-29T05:27:17.743473+00:00",
  "estreia": false,
  "sf_erro": "o site não entregou o feed (provável bloqueio a robôs)"
 }
