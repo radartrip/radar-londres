@@ -7538,6 +7538,15 @@
     "cia": "FR",
     "escalas": 1,
     "gaveta": "datas"
+   },
+   {
+    "t": "2026-12-03T12:38:30.393811+00:00",
+    "preco": 530,
+    "ida": "2027-03-05",
+    "volta": "2027-03-14",
+    "cia": "FR",
+    "escalas": 1,
+    "gaveta": "datas"
    }
   ],
   "RIO": [
@@ -12157,6 +12166,15 @@
     "cia": "FR",
     "escalas": 2,
     "gaveta": "datas"
+   },
+   {
+    "t": "2026-12-03T12:38:30.393811+00:00",
+    "preco": 624,
+    "ida": "2027-02-27",
+    "volta": "2027-03-08",
+    "cia": "FR",
+    "escalas": 2,
+    "gaveta": "datas"
    }
   ],
   "GYN": [
@@ -15633,6 +15651,15 @@
     "cia": "FR",
     "escalas": 2,
     "gaveta": "datas"
+   },
+   {
+    "t": "2026-12-03T12:38:30.393811+00:00",
+    "preco": 939,
+    "ida": "2027-01-22",
+    "volta": "2027-01-23",
+    "cia": "FR",
+    "escalas": 2,
+    "gaveta": "datas"
    }
   ],
   "VIX": [
@@ -18872,6 +18899,15 @@
    {
     "t": "2026-12-03T10:02:40.586121+00:00",
     "preco": 1299,
+    "ida": "2026-12-25",
+    "volta": "2027-01-05",
+    "cia": "TAP",
+    "escalas": 1,
+    "gaveta": "datas"
+   },
+   {
+    "t": "2026-12-03T12:38:30.393811+00:00",
+    "preco": 1300,
     "ida": "2026-12-25",
     "volta": "2027-01-05",
     "cia": "TAP",
@@ -22303,6 +22339,15 @@
     "cia": "U2",
     "escalas": 2,
     "gaveta": "datas"
+   },
+   {
+    "t": "2026-12-03T12:38:30.393811+00:00",
+    "preco": 1204,
+    "ida": "2027-01-09",
+    "volta": "2027-01-14",
+    "cia": "U2",
+    "escalas": 2,
+    "gaveta": "datas"
    }
   ],
   "FLN": [
@@ -23484,6 +23529,15 @@
     "cia": "U2",
     "escalas": 2,
     "gaveta": "datas"
+   },
+   {
+    "t": "2026-12-03T12:38:30.393811+00:00",
+    "preco": 1263,
+    "ida": "2026-12-14",
+    "volta": "2026-12-21",
+    "cia": "U2",
+    "escalas": 2,
+    "gaveta": "datas"
    }
   ]
  },
@@ -23501,7 +23555,7 @@
  "offset": 834995782,
  "sf_vistos": [],
  "ultimo_quadro": "2026-12-03",
- "ultima_leitura": "2026-12-03T10:02:40.586121+00:00",
+ "ultima_leitura": "2026-12-03T12:38:30.393811+00:00",
  "estreia": false,
  "sf_erro": "o site não entregou o feed (provável bloqueio a robôs)"
 }
