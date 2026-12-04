@@ -7565,6 +7565,15 @@
     "cia": "FR",
     "escalas": 2,
     "gaveta": "datas"
+   },
+   {
+    "t": "2026-12-04T18:07:58.099677+00:00",
+    "preco": 597,
+    "ida": "2027-02-07",
+    "volta": "2027-03-14",
+    "cia": "FR",
+    "escalas": 2,
+    "gaveta": "datas"
    }
   ],
   "RIO": [
@@ -12211,6 +12220,15 @@
     "cia": "W4",
     "escalas": 2,
     "gaveta": "datas"
+   },
+   {
+    "t": "2026-12-04T18:07:58.099677+00:00",
+    "preco": 625,
+    "ida": "2027-02-26",
+    "volta": "2027-03-07",
+    "cia": "W4",
+    "escalas": 2,
+    "gaveta": "datas"
    }
   ],
   "GYN": [
@@ -15714,6 +15732,15 @@
     "cia": "FR",
     "escalas": 2,
     "gaveta": "datas"
+   },
+   {
+    "t": "2026-12-04T18:07:58.099677+00:00",
+    "preco": 939,
+    "ida": "2027-01-22",
+    "volta": "2027-01-23",
+    "cia": "FR",
+    "escalas": 2,
+    "gaveta": "datas"
    }
   ],
   "VIX": [
@@ -17015,6 +17042,15 @@
    },
    {
     "t": "2026-12-04T08:57:17.693788+00:00",
+    "preco": 1043,
+    "ida": "2026-12-10",
+    "volta": "2026-12-17",
+    "cia": "ITA",
+    "escalas": 3,
+    "gaveta": "datas"
+   },
+   {
+    "t": "2026-12-04T18:07:58.099677+00:00",
     "preco": 1043,
     "ida": "2026-12-10",
     "volta": "2026-12-17",
@@ -19002,6 +19038,15 @@
     "volta": "2027-01-05",
     "cia": "TAP",
     "escalas": 1,
+    "gaveta": "datas"
+   },
+   {
+    "t": "2026-12-04T18:07:58.099677+00:00",
+    "preco": 699,
+    "ida": "2027-04-01",
+    "volta": "2027-04-04",
+    "cia": "W9",
+    "escalas": 2,
     "gaveta": "datas"
    }
   ],
@@ -22456,6 +22501,15 @@
     "cia": "U2",
     "escalas": 2,
     "gaveta": "datas"
+   },
+   {
+    "t": "2026-12-04T18:07:58.099677+00:00",
+    "preco": 1204,
+    "ida": "2027-01-09",
+    "volta": "2027-01-14",
+    "cia": "U2",
+    "escalas": 2,
+    "gaveta": "datas"
    }
   ],
   "FLN": [
@@ -23664,6 +23718,15 @@
     "cia": "FR",
     "escalas": 2,
     "gaveta": "datas"
+   },
+   {
+    "t": "2026-12-04T18:07:58.099677+00:00",
+    "preco": 905,
+    "ida": "2027-03-13",
+    "volta": "2027-04-10",
+    "cia": "FR",
+    "escalas": 2,
+    "gaveta": "datas"
    }
   ]
  },
@@ -23677,16 +23740,21 @@
    "t": "2026-12-04T08:57:17.693788+00:00",
    "preco": 905,
    "codigo": "RL-0003"
+  },
+  "FOR": {
+   "t": "2026-12-04T18:07:58.099677+00:00",
+   "preco": 699,
+   "codigo": "RL-0004"
   }
  },
- "contador": 3,
+ "contador": 4,
  "dono": 1563466382,
  "canal": -1004494101219,
  "canal_nome": "Radar Londres",
  "offset": 834995782,
  "sf_vistos": [],
  "ultimo_quadro": "2026-12-04",
- "ultima_leitura": "2026-12-04T08:57:17.693788+00:00",
+ "ultima_leitura": "2026-12-04T18:07:58.099677+00:00",
  "estreia": false,
  "sf_erro": "o site não entregou o feed (provável bloqueio a robôs)"
 }
