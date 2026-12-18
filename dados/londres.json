@@ -7835,6 +7835,15 @@
     "cia": "FR",
     "escalas": 2,
     "gaveta": "datas"
+   },
+   {
+    "t": "2026-12-18T06:44:58.858299+00:00",
+    "preco": 581,
+    "ida": "2027-03-17",
+    "volta": "2027-04-02",
+    "cia": "FR",
+    "escalas": 2,
+    "gaveta": "datas"
    }
   ],
   "RIO": [
@@ -12751,6 +12760,15 @@
     "cia": "FR",
     "escalas": 2,
     "gaveta": "datas"
+   },
+   {
+    "t": "2026-12-18T06:44:58.858299+00:00",
+    "preco": 687,
+    "ida": "2027-03-06",
+    "volta": "2027-03-14",
+    "cia": "FR",
+    "escalas": 2,
+    "gaveta": "datas"
    }
   ],
   "GYN": [
@@ -16461,6 +16479,15 @@
     "cia": "British Airways",
     "escalas": 2,
     "gaveta": "datas"
+   },
+   {
+    "t": "2026-12-18T06:44:58.858299+00:00",
+    "preco": 1071,
+    "ida": "2027-07-08",
+    "volta": "2027-07-26",
+    "cia": "British Airways",
+    "escalas": 2,
+    "gaveta": "datas"
    }
   ],
   "VIX": [
@@ -20155,6 +20182,15 @@
     "cia": "W9",
     "escalas": 2,
     "gaveta": "datas"
+   },
+   {
+    "t": "2026-12-18T06:44:58.858299+00:00",
+    "preco": 984,
+    "ida": "2027-01-17",
+    "volta": "2027-01-20",
+    "cia": "W9",
+    "escalas": 2,
+    "gaveta": "datas"
    }
   ],
   "SSA": [
@@ -21456,6 +21492,15 @@
    },
    {
     "t": "2026-12-18T00:47:55.035612+00:00",
+    "preco": 943,
+    "ida": "2027-01-06",
+    "volta": "2027-01-23",
+    "cia": "FR",
+    "escalas": 2,
+    "gaveta": "datas"
+   },
+   {
+    "t": "2026-12-18T06:44:58.858299+00:00",
     "preco": 943,
     "ida": "2027-01-06",
     "volta": "2027-01-23",
@@ -25329,6 +25374,15 @@
     "cia": "TAP",
     "escalas": 2,
     "gaveta": "datas"
+   },
+   {
+    "t": "2026-12-18T06:44:58.858299+00:00",
+    "preco": 860,
+    "ida": "2027-06-01",
+    "volta": "2027-06-14",
+    "cia": "TAP",
+    "escalas": 2,
+    "gaveta": "datas"
    }
   ],
   "BHZ": [
@@ -25520,6 +25574,15 @@
     "cia": "FR",
     "escalas": 2,
     "gaveta": "datas"
+   },
+   {
+    "t": "2026-12-18T06:44:58.858299+00:00",
+    "preco": 837,
+    "ida": "2027-02-02",
+    "volta": "2027-02-26",
+    "cia": "FR",
+    "escalas": 2,
+    "gaveta": "datas"
    }
   ],
   "BEL": [
@@ -25594,6 +25657,15 @@
     "cia": "FR",
     "escalas": 2,
     "gaveta": "datas"
+   },
+   {
+    "t": "2026-12-18T06:44:58.858299+00:00",
+    "preco": 1047,
+    "ida": "2027-01-06",
+    "volta": "2027-01-23",
+    "cia": "FR",
+    "escalas": 2,
+    "gaveta": "datas"
    }
   ]
  },
@@ -25621,7 +25693,7 @@
  "offset": 834995782,
  "sf_vistos": [],
  "ultimo_quadro": "2026-12-17",
- "ultima_leitura": "2026-12-18T00:47:55.035612+00:00",
+ "ultima_leitura": "2026-12-18T06:44:58.858299+00:00",
  "estreia": false,
- "sf_erro": "The read operation timed out"
+ "sf_erro": "o site não entregou o feed (provável bloqueio a robôs)"
 }
