@@ -7952,6 +7952,15 @@
     "cia": "W4",
     "escalas": 1,
     "gaveta": "datas"
+   },
+   {
+    "t": "2026-12-20T22:32:56.862611+00:00",
+    "preco": 564,
+    "ida": "2027-03-17",
+    "volta": "2027-04-02",
+    "cia": "W4",
+    "escalas": 1,
+    "gaveta": "datas"
    }
   ],
   "RIO": [
@@ -12980,6 +12989,15 @@
    {
     "t": "2026-12-20T18:35:19.980520+00:00",
     "preco": 686,
+    "ida": "2027-03-06",
+    "volta": "2027-03-14",
+    "cia": "FR",
+    "escalas": 3,
+    "gaveta": "datas"
+   },
+   {
+    "t": "2026-12-20T22:32:56.862611+00:00",
+    "preco": 685,
     "ida": "2027-03-06",
     "volta": "2027-03-14",
     "cia": "FR",
@@ -21957,6 +21975,15 @@
     "cia": "FR",
     "escalas": 2,
     "gaveta": "datas"
+   },
+   {
+    "t": "2026-12-20T22:32:56.862611+00:00",
+    "preco": 943,
+    "ida": "2027-01-06",
+    "volta": "2027-01-23",
+    "cia": "FR",
+    "escalas": 2,
+    "gaveta": "datas"
    }
   ],
   "CWB": [
@@ -24454,6 +24481,15 @@
     "cia": "LATAM",
     "escalas": 1,
     "gaveta": "datas"
+   },
+   {
+    "t": "2026-12-20T22:32:56.862611+00:00",
+    "preco": 1417,
+    "ida": "2027-01-01",
+    "volta": "2027-01-10",
+    "cia": "LATAM",
+    "escalas": 1,
+    "gaveta": "datas"
    }
   ],
   "FLN": [
@@ -26049,6 +26085,15 @@
     "cia": "TAP",
     "escalas": 2,
     "gaveta": "datas"
+   },
+   {
+    "t": "2026-12-20T22:32:56.862611+00:00",
+    "preco": 860,
+    "ida": "2027-06-01",
+    "volta": "2027-06-14",
+    "cia": "TAP",
+    "escalas": 2,
+    "gaveta": "datas"
    }
   ],
   "BHZ": [
@@ -26357,6 +26402,15 @@
     "cia": "W4",
     "escalas": 3,
     "gaveta": "datas"
+   },
+   {
+    "t": "2026-12-20T22:32:56.862611+00:00",
+    "preco": 916,
+    "ida": "2027-01-15",
+    "volta": "2027-01-29",
+    "cia": "W4",
+    "escalas": 3,
+    "gaveta": "datas"
    }
   ],
   "BEL": [
@@ -26548,6 +26602,15 @@
     "cia": "FR",
     "escalas": 2,
     "gaveta": "datas"
+   },
+   {
+    "t": "2026-12-20T22:32:56.862611+00:00",
+    "preco": 1047,
+    "ida": "2027-01-06",
+    "volta": "2027-01-23",
+    "cia": "FR",
+    "escalas": 2,
+    "gaveta": "datas"
    }
   ]
  },
@@ -26575,7 +26638,7 @@
  "offset": 834995782,
  "sf_vistos": [],
  "ultimo_quadro": "2026-12-20",
- "ultima_leitura": "2026-12-20T18:35:19.980520+00:00",
+ "ultima_leitura": "2026-12-20T22:32:56.862611+00:00",
  "estreia": false,
  "sf_erro": "o site não entregou o feed (provável bloqueio a robôs)"
 }
