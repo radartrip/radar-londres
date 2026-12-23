@@ -8042,6 +8042,15 @@
     "cia": "W4",
     "escalas": 1,
     "gaveta": "datas"
+   },
+   {
+    "t": "2026-12-23T17:57:14.373640+00:00",
+    "preco": 564,
+    "ida": "2027-03-17",
+    "volta": "2027-04-02",
+    "cia": "W4",
+    "escalas": 1,
+    "gaveta": "datas"
    }
   ],
   "RIO": [
@@ -13159,6 +13168,15 @@
    },
    {
     "t": "2026-12-23T10:25:26.200246+00:00",
+    "preco": 665,
+    "ida": "2027-04-12",
+    "volta": "2027-04-27",
+    "cia": "U2",
+    "escalas": 2,
+    "gaveta": "datas"
+   },
+   {
+    "t": "2026-12-23T17:57:14.373640+00:00",
     "preco": 665,
     "ida": "2027-04-12",
     "volta": "2027-04-27",
@@ -24778,6 +24796,15 @@
     "cia": "LATAM",
     "escalas": 1,
     "gaveta": "datas"
+   },
+   {
+    "t": "2026-12-23T17:57:14.373640+00:00",
+    "preco": 1417,
+    "ida": "2027-01-01",
+    "volta": "2027-01-10",
+    "cia": "LATAM",
+    "escalas": 1,
+    "gaveta": "datas"
    }
   ],
   "FLN": [
@@ -27079,7 +27106,7 @@
  "offset": 834995782,
  "sf_vistos": [],
  "ultimo_quadro": "2026-12-23",
- "ultima_leitura": "2026-12-23T10:25:26.200246+00:00",
+ "ultima_leitura": "2026-12-23T17:57:14.373640+00:00",
  "estreia": false,
  "sf_erro": "o site não entregou o feed (provável bloqueio a robôs)"
 }
