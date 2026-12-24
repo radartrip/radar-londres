@@ -8069,6 +8069,15 @@
     "cia": "W4",
     "escalas": 1,
     "gaveta": "datas"
+   },
+   {
+    "t": "2026-12-24T11:40:57.614843+00:00",
+    "preco": 577,
+    "ida": "2027-04-13",
+    "volta": "2027-04-27",
+    "cia": "FR",
+    "escalas": 2,
+    "gaveta": "datas"
    }
   ],
   "RIO": [
@@ -13213,6 +13222,15 @@
    },
    {
     "t": "2026-12-24T03:26:49.148975+00:00",
+    "preco": 665,
+    "ida": "2027-04-12",
+    "volta": "2027-04-27",
+    "cia": "U2",
+    "escalas": 2,
+    "gaveta": "datas"
+   },
+   {
+    "t": "2026-12-24T11:40:57.614843+00:00",
     "preco": 665,
     "ida": "2027-04-12",
     "volta": "2027-04-27",
@@ -24859,6 +24877,15 @@
     "cia": "LATAM",
     "escalas": 1,
     "gaveta": "datas"
+   },
+   {
+    "t": "2026-12-24T11:40:57.614843+00:00",
+    "preco": 1417,
+    "ida": "2027-01-01",
+    "volta": "2027-01-10",
+    "cia": "LATAM",
+    "escalas": 1,
+    "gaveta": "datas"
    }
   ],
   "FLN": [
@@ -27159,8 +27186,8 @@
  "canal_nome": "Radar Londres",
  "offset": 834995782,
  "sf_vistos": [],
- "ultimo_quadro": "2026-12-23",
- "ultima_leitura": "2026-12-24T03:26:49.148975+00:00",
+ "ultimo_quadro": "2026-12-24",
+ "ultima_leitura": "2026-12-24T11:40:57.614843+00:00",
  "estreia": false,
  "sf_erro": "o site não entregou o feed (provável bloqueio a robôs)"
 }
