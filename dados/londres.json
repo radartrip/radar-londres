@@ -8168,6 +8168,15 @@
     "cia": "ITA",
     "escalas": 1,
     "gaveta": "datas"
+   },
+   {
+    "t": "2026-12-27T05:59:03.130491+00:00",
+    "preco": 565,
+    "ida": "2027-03-05",
+    "volta": "2027-03-14",
+    "cia": "ITA",
+    "escalas": 1,
+    "gaveta": "datas"
    }
   ],
   "RIO": [
@@ -13415,6 +13424,15 @@
     "ida": "2027-03-06",
     "volta": "2027-03-14",
     "cia": "ITA",
+    "escalas": 2,
+    "gaveta": "datas"
+   },
+   {
+    "t": "2026-12-27T05:59:03.130491+00:00",
+    "preco": 604,
+    "ida": "2027-03-06",
+    "volta": "2027-03-14",
+    "cia": "FR",
     "escalas": 2,
     "gaveta": "datas"
    }
@@ -22461,6 +22479,15 @@
     "cia": "W9",
     "escalas": 3,
     "gaveta": "datas"
+   },
+   {
+    "t": "2026-12-27T05:59:03.130491+00:00",
+    "preco": 875,
+    "ida": "2027-10-13",
+    "volta": "2027-10-20",
+    "cia": "W9",
+    "escalas": 3,
+    "gaveta": "datas"
    }
   ],
   "CWB": [
@@ -26859,6 +26886,15 @@
     "cia": "FR",
     "escalas": 2,
     "gaveta": "datas"
+   },
+   {
+    "t": "2026-12-27T05:59:03.130491+00:00",
+    "preco": 750,
+    "ida": "2027-01-26",
+    "volta": "2027-03-01",
+    "cia": "FR",
+    "escalas": 2,
+    "gaveta": "datas"
    }
   ],
   "BHZ": [
@@ -27475,7 +27511,7 @@
  "offset": 834995782,
  "sf_vistos": [],
  "ultimo_quadro": "2026-12-26",
- "ultima_leitura": "2026-12-26T23:45:22.288122+00:00",
+ "ultima_leitura": "2026-12-27T05:59:03.130491+00:00",
  "estreia": false,
  "sf_erro": "o site não entregou o feed (provável bloqueio a robôs)"
 }
