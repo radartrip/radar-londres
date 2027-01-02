@@ -2937,6 +2937,15 @@
     "cia": "FR",
     "escalas": 2,
     "gaveta": "datas"
+   },
+   {
+    "t": "2027-01-02T15:29:09.058612+00:00",
+    "preco": 1324,
+    "ida": "2027-01-04",
+    "volta": "2027-01-10",
+    "cia": "FR",
+    "escalas": 2,
+    "gaveta": "datas"
    }
   ],
   "SAO": [
@@ -8384,6 +8393,15 @@
     "cia": "ITA",
     "escalas": 1,
     "gaveta": "datas"
+   },
+   {
+    "t": "2027-01-02T15:29:09.058612+00:00",
+    "preco": 550,
+    "ida": "2027-02-18",
+    "volta": "2027-03-20",
+    "cia": "ITA",
+    "escalas": 1,
+    "gaveta": "datas"
    }
   ],
   "RIO": [
@@ -13825,6 +13843,15 @@
    },
    {
     "t": "2027-01-02T07:50:32.453819+00:00",
+    "preco": 589,
+    "ida": "2027-03-10",
+    "volta": "2027-03-21",
+    "cia": "FR",
+    "escalas": 3,
+    "gaveta": "datas"
+   },
+   {
+    "t": "2027-01-02T15:29:09.058612+00:00",
     "preco": 589,
     "ida": "2027-03-10",
     "volta": "2027-03-21",
@@ -23073,6 +23100,15 @@
     "cia": "W9",
     "escalas": 3,
     "gaveta": "datas"
+   },
+   {
+    "t": "2027-01-02T15:29:09.058612+00:00",
+    "preco": 875,
+    "ida": "2027-10-13",
+    "volta": "2027-10-20",
+    "cia": "W9",
+    "escalas": 3,
+    "gaveta": "datas"
    }
   ],
   "CWB": [
@@ -25786,6 +25822,15 @@
     "cia": "TAP",
     "escalas": 1,
     "gaveta": "datas"
+   },
+   {
+    "t": "2027-01-02T15:29:09.058612+00:00",
+    "preco": 1177,
+    "ida": "2027-08-01",
+    "volta": "2027-08-07",
+    "cia": "TAP",
+    "escalas": 1,
+    "gaveta": "datas"
    }
   ],
   "FLN": [
@@ -27732,6 +27777,15 @@
     "cia": "W9",
     "escalas": 2,
     "gaveta": "datas"
+   },
+   {
+    "t": "2027-01-02T15:29:09.058612+00:00",
+    "preco": 755,
+    "ida": "2027-04-01",
+    "volta": "2027-04-08",
+    "cia": "W9",
+    "escalas": 2,
+    "gaveta": "datas"
    }
   ],
   "BHZ": [
@@ -28347,8 +28401,8 @@
  "canal_nome": "Radar Londres",
  "offset": 834995782,
  "sf_vistos": [],
- "ultimo_quadro": "2027-01-01",
- "ultima_leitura": "2027-01-02T07:50:32.453819+00:00",
+ "ultimo_quadro": "2027-01-02",
+ "ultima_leitura": "2027-01-02T15:29:09.058612+00:00",
  "estreia": false,
  "sf_erro": "o site não entregou o feed (provável bloqueio a robôs)"
 }
